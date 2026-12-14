@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(code --list-extensions)",
+      "Bash(npm -v)",
+      "Bash(npm init *)",
+      "Bash(npm i *)"
+    ]
+  }
+}
