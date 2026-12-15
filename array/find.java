@@ -62,6 +62,7 @@ public class find {
         }
     }
 
+    /*Q: Max val of arr[j]-arr[i] where j>i always. */
     public static int findMaxDepth(int[] arr) {
         if (arr.length == 1) {
             return arr[0];
@@ -80,5 +81,34 @@ public class find {
         }
 
         return arr[max] - arr[min];
+    }
+
+    public static void findFreq(int[] arr) {
+        int count = 0;
+
+        int currentEle = arr[0];
+
+        for (int i = 0; i < arr.length; i++) {
+            if (arr[i] == currentEle) {
+                ++count;
+            } else {
+                //print the fre. first
+                System.out.println("Ele : " + currentEle + " = " + count);
+                currentEle = arr[i];
+                //reset count
+                count = 1;
+            }
+        }
+        System.out.println("Ele :" + currentEle + " = " + count);
+    }
+
+    //Q : Buy & Sell aim is to get the maximum profit.
+    public static void FindMaxProfit(int[] arr) {
+        int profit = 0;
+
+        for (int i = 0; i < arr.length; i++) {
+            if(arr[i]>)
+            //TODO
+        }
     }
 }

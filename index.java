@@ -8,7 +8,7 @@ public class index {
 
         System.out.println("===========START==============");
 
-        System.out.print("How many no. you want to insert into the array? ");
+        System.out.print("How many no. you want to insert into the array ? ");
 
         int size = scan.nextInt();
 
@@ -20,15 +20,9 @@ public class index {
             arr[i] = scan.nextInt();
         }
 
-        System.out.print("Your entered array is this [");
+        System.out.println("Your entered array is this " + Arrays.toString(arr));
 
-        for (int i = 0; i < size; i++) {
-            System.out.print(arr[i] + ",");
-        }
-
-        System.out.println("]");
-
-        System.out.println("++++++?" + find.findMaxDepth(arr));
+        find.findFreq(arr);
 
         scan.close();
     }
