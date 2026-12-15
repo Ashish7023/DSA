@@ -22,7 +22,7 @@ public class index {
 
         System.out.println("Your entered array is this " + Arrays.toString(arr));
 
-        find.findFreq(arr);
+        System.out.printf("MAX IS : %d%n", find.FindMaxSub(arr));
 
         scan.close();
     }

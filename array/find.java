@@ -1,5 +1,7 @@
 package array;
 
+import java.util.*;
+
 public class find {
 
     public static int findLargest(int[] arr) {
@@ -103,11 +105,49 @@ public class find {
     }
 
     //Q : Buy & Sell aim is to get the maximum profit.
-    public static void FindMaxProfit(int[] arr) {
+    /*Approach : in this question the trick is that, form the current 
+    index will check the next value and if the value is going down then will
+    stop the profit calculate and if isn't then keep calculate the profit.*/
+    public static int FindMaxProfit(int[] arr) {
         int profit = 0;
 
+        for (int i = 0; i < arr.length - 1; i++) {
+            if (arr[i] < arr[i + 1]) {
+                profit += arr[i + 1] - arr[i];
+            }
+        }
+        return profit;
+    }
+
+    //Q: Max Sub Array
+
+    /*Approach : to solve this we have to calculate the pre-sum e.g. we have some sum in the middle of the traversal
+    and when we are talking the new ele. then we have to think like this either this ele will increase my sum or the decrease
+    my exiting sum if it's increase then i keep added into my pre-sum or if not then i'll go compare with which way is better to go alone with ele.
+    or just add and then check.*/
+
+    //Kadane's Algorithm
+    public static int FindMaxSub(int[] arr) {
+        int max = Integer.MIN_VALUE;
+
+        int total = 0;
+
         for (int i = 0; i < arr.length; i++) {
-            if(arr[i]>)
+            //finding out which option is best of us whether go alone or the added and the go.
+            total = Math.max(total + arr[i], arr[i]);
+            //if the total is bigger then the current max then update the max.
+            max = Math.max(total, max);
+        }
+
+        return max;
+    }
+
+    public findMaxEvenOdd(int[] arr) {
+        int res = 0;
+
+        int current = 0;
+
+        for (int i = 0; i < arr.length; i++) {
             //TODO
         }
     }
