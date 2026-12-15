@@ -33,7 +33,7 @@ public class find {
         return Max2;
     }
 
-    public static boolean isSorted(int[] arr) {
+    public static boolean findIsSorted(int[] arr) {
         if (arr.length == 1) return true;
 
         for (int i = 1; i < arr.length; i++) {
@@ -42,5 +42,43 @@ public class find {
             }
         }
         return true;
+    }
+
+    public static void findLeader(int[] arr) {
+        if (arr.length == 1) {
+            System.out.println(arr[0]);
+            return;
+        }
+
+        int currentLeader = arr[arr.length - 1];
+
+        System.out.print(currentLeader + " ");
+
+        for (int i = arr.length - 1; i >= 0; i--) {
+            if (arr[i] > currentLeader) {
+                System.out.print(arr[i] + " ");
+                currentLeader = arr[i];
+            }
+        }
+    }
+
+    public static int findMaxDepth(int[] arr) {
+        if (arr.length == 1) {
+            return arr[0];
+        }
+
+        int min = 0;
+        int max = 1;
+
+        for (int i = 1; i < arr.length; i++) {
+            if (arr[max] < arr[i]) {
+                max = i;
+            }
+            if (arr[i] < arr[min] && i < max) {
+                min = i;
+            }
+        }
+
+        return arr[max] - arr[min];
     }
 }

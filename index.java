@@ -28,11 +28,7 @@ public class index {
 
         System.out.println("]");
 
-        remove.removeDuplicate(arr);
-
-        for (int num : arr) {
-            System.out.print(num + " ");
-        }
+        System.out.println("++++++?" + find.findMaxDepth(arr));
 
         scan.close();
     }
